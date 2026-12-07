@@ -4,24 +4,24 @@
   "go": {
     "image": "golang",
     "tag": "1.27.4-trixie",
-    "digest": "sha256:f18c3d73a184fb0582828510722e723b63a93f7188d11dd223d9be6f6880e65d"
+    "digest": "sha256:0265811751813d84b20ece57dc7af6c2f9832595c5e8dc3d138f05aca9f9bf28"
   },
   "images": {
     "valkey-9": {
       "engine": "valkey",
       "line": "9",
-      "release": "9.2.0",
+      "release": "9.2.1",
       "base": {
         "image": "valkey/valkey",
-        "tag": "9.2.0",
-        "digest": "sha256:1c2b25b09f354c66fe994733acdf12fcfd4bdf6f3bd92b88a93a70378d884056"
+        "tag": "9.2.1",
+        "digest": "sha256:1b0f8bddc9e92cfb06880738844dcfab84133c7b6a4825f5379cfcd7b8d53c70"
       },
       "packages": {
         "procps": "2:4.0.4-9",
         "iproute2": "6.15.0-1",
         "jq": "1.7.1-6+deb13u4",
         "curl": "8.14.1-2+deb13u7",
-        "openssl": "3.5.9-1~deb13u1",
+        "openssl": "3.5.10-1~deb13u1",
         "ca-certificates": "20250419+deb13u1"
       },
       "sources": {
@@ -38,14 +38,14 @@
       "base": {
         "image": "valkey/valkey",
         "tag": "8.1.12",
-        "digest": "sha256:5032c4dd7abe08d6fd9382054608183e2bf1f7e3895ef619b8784698454325f7"
+        "digest": "sha256:834e588e42f3fbed0a43899ce655e5426b5315752170c8f9d80056ec6b3f0c5f"
       },
       "packages": {
         "procps": "2:4.0.4-9",
         "iproute2": "6.15.0-1",
         "jq": "1.7.1-6+deb13u4",
         "curl": "8.14.1-2+deb13u7",
-        "openssl": "3.5.9-1~deb13u1",
+        "openssl": "3.5.10-1~deb13u1",
         "ca-certificates": "20250419+deb13u1"
       },
       "sources": {
@@ -62,14 +62,14 @@
       "base": {
         "image": "valkey/valkey",
         "tag": "7.2.16",
-        "digest": "sha256:edf27a750238c2a8be56d6c365d21930926cfee23385efe88cc6df9df2c911a1"
+        "digest": "sha256:ded508694c6779cf541c7adf0fe37a2b245e0ebaea13f8a1ee39c0082ea17f51"
       },
       "packages": {
         "procps": "2:4.0.4-9",
         "iproute2": "6.15.0-1",
         "jq": "1.7.1-6+deb13u4",
         "curl": "8.14.1-2+deb13u7",
-        "openssl": "3.5.9-1~deb13u1",
+        "openssl": "3.5.10-1~deb13u1",
         "ca-certificates": "20250419+deb13u1"
       },
       "sources": {
