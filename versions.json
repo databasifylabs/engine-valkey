@@ -14,7 +14,7 @@
       "base": {
         "image": "valkey/valkey",
         "tag": "9.2.2",
-        "digest": "sha256:1789cb9924bde095461d6d1f4543deefa5929aaff7808a86f4b8f0f275a60b91"
+        "digest": "sha256:4f4df4329a2987d49cc51196136f523cbba2f8bd331cca23a7d85ca058e2d28d"
       },
       "packages": {
         "procps": "2:4.0.4-9",
@@ -38,7 +38,7 @@
       "base": {
         "image": "valkey/valkey",
         "tag": "8.1.13",
-        "digest": "sha256:d7fbb828d41b0d6859be1f33d53f65b5f7c3f07a4052e6b83b3b3664d2f147cd"
+        "digest": "sha256:77155c89fcd7fd7a2c129f308630ca0807dc152b913897c7b03e5cfc29197dc0"
       },
       "packages": {
         "procps": "2:4.0.4-9",
@@ -62,7 +62,7 @@
       "base": {
         "image": "valkey/valkey",
         "tag": "7.2.17",
-        "digest": "sha256:b410d4e4938e7a9ed4d977df6bf1e86c5398d88982ea6ca62e0dc6a184b0063f"
+        "digest": "sha256:fd26a2686a580141c4573552866917d901a8e7c33c85feab017e38ed705acf16"
       },
       "packages": {
         "procps": "2:4.0.4-9",
